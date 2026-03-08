@@ -1,0 +1,111 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="description" content="История и особенности языка программирования Kotlin">
+    <meta name="keywords" content="Kotlin, Java, программирование, JetBrains, Android">
+    <meta name="author" content="Renat Abdulmutalibov">
+    <title>Особенности синтаксиса Kotlin</title>
+    <link rel="stylesheet" type="text/css" href="index.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header id="site-title">
+            <h1>KotlinLang</h1>
+        </header>
+
+        <div id="logo-menu">
+            <div>
+                <img src="../main_page/imgs/Kotlin_Icon.png" alt="Логотип Kotlin" width="50" height="50">
+            </div>
+            <nav id="nav">
+                <a href="../main_page/index.html">История</a>
+                <a href="page2.html">Особенности</a>
+                <a href="/page3/page3.html">Источники</a>
+            </nav>
+        </div>
+
+        <h2>Ключевые особенности</h2>
+
+        <hr>
+
+        <main>
+
+            <section>
+                <h3>Философия дизайна: прагматичность и лаконичность</h3>
+                <p>Kotlin создавался не как экспериментальная площадка для новых парадигм, а как прагматичный инструмент для решения реальных задач. Его главная цель — сделать код короче, понятнее и безопаснее, чем на Java, при этом сохраняя полную совместимость с существующей экосистемой. Это означает, что вы можете использовать все библиотеки и фреймворки Java прямо в Kotlin, что обеспечило его быстрый старт в enterprise-разработке.</p>
+            </section>
+
+            <section>
+                <h3>Основные возможности, изменившие подход к разработке</h3>
+                
+                <article>
+                    <h4>Null Safety (Безопасность работы с null)</h4>
+                    <p>Одна из главных "головных болей" в Java — <dfn>NullPointerException</dfn>. В Kotlin типы данных по умолчанию не могут быть null. Если переменная может быть пустой, это нужно явно указать знаком вопроса (<code>String?</code>). Это позволяет компилятору предотвращать миллионы ошибок еще на этапе компиляции.</p>
+                </article>
+                
+                <article>
+                    <h4>Extension Functions (Функции-расширения)</h4>
+                    <p>Kotlin позволяет добавлять новые функции в существующие классы без наследования. Например, можно добавить метод <code>isEmail()</code> для класса <code>String</code>, и он будет выглядеть так, будто был там всегда.</p>
+                </article>
+                
+                <article>
+                    <h4>Coroutines (Сопрограммы)</h4>
+                    <p>Вместо тяжеловесных потоков (threads) Kotlin предлагает корутины — легкие "нити" для асинхронного программирования. Они позволяют писать асинхронный код в последовательном, понятном стиле, без коллбэков (callback hell).</p>
+                </article>
+            </section>
+
+            <hr class="light">
+
+            <section>
+                <h3>Сравнение возможностей (версии 1.0 и современные)</h3>
+                
+                <table>
+                    <caption><strong>Таблица 2. Эволюция синтаксиса Kotlin</strong></caption>
+                    <tr>
+                        <th>Версия Kotlin</th>
+                        <th colspan="2">Возможности и синтаксический сахар</th>
+                    </tr>
+                    <tr>
+                        <td>1.0 (2016)</td>
+                        <td>Data classes, лямбды</td>
+                        <td>Базовые extension-функции</td>
+                    </tr>
+                    <tr>
+                        <td>1.3 (2018)</td>
+                        <td colspan="2">Стабильные корутины (coroutines)</td>
+                    </tr>
+                    <tr>
+                        <td>1.5 (2021)</td>
+                        <td>Value classes (inline)</td>
+                        <td>JVM records support</td>
+                    </tr>
+                    <tr>
+                        <td>1.9 (2023)</td>
+                        <td colspan="2">Kotlin Multiplatform — стабильный ABI</td>
+                    </tr>
+                </table>
+                <p><em>* Таблица демонстрирует объединение столбцов для строк с ключевыми релизами.</em></p>
+            </section>
+
+            <hr class="light">
+
+            <section>
+                <h3>Почему Kotlin — это не просто "замена Java"?</h3>
+                <p>В отличие от многих языков, пытавшихся "убить Java", Kotlin выбрал путь интеграции. Это позволило ему занять уникальную нишу. Сегодня Kotlin — это не только язык для Android или бэкенда. Это язык, который объединяет платформы: вы можете писать общую бизнес-логику для iOS и Android один раз на Kotlin Multiplatform, экономя ресурсы команд.</p>
+            </section>
+
+        </main>
+
+        <hr>
+
+        <footer>
+            <address>&copy; 2026 KotlinLang. Все права защищены. Учебная работа по Web-технологиям.</address>
+        </footer>
+
+    </div>
+
+</body>
+</html>
